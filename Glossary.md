@@ -1,0 +1,42 @@
+- training data
+- feature engineering
+- model selection
+- learning algorithm
+- test data
+- example
+- label
+- nearest neighbors
+- feature vector
+- feature
+- feature values
+- error rate
+- training error rate
+- test error rate
+- hyperparameter
+- input space
+- output space
+- classification problem
+- classes
+- binary classification
+- multi-class prediction
+- classifier
+- generative model (for classification)
+- class prior
+- class conditional distributions
+- normal generative model
+- predictor / prediction function
+- loss function
+- zero-one loss
+- squared error / square loss
+- risk
+- bias-variance decomposition
+- conditional mean function
+- decision tree
+- model averaging
+- bootstrap resampling
+- sum of squared errors
+- ordinary least squares
+- normal equations
+- weight vector
+- normal linear regression model
+- empirical risk
